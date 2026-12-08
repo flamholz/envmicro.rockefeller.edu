@@ -20,9 +20,7 @@
     data-style="{{ include.style }}"
     aria-label="{{ member.name | default: "member link" | regex_strip }}"
   >
-    {% if type %}
-      {% include icon.html icon=type.icon %}
-    {% endif %}
+    {% comment %} lab site: no role icon badge on portraits {% endcomment %}
 
     <img
       src="{{ member.image | relative_url | uri_escape }}"
