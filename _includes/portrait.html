@@ -11,7 +11,9 @@
 
 <div class="portrait-wrapper">
   <a
-    {% if page.slug != member.slug %}
+    {% if member.link %}
+      href="{{ member.link | uri_escape }}"
+    {% elsif page.slug != member.slug %}
       href="{{ member.url | relative_url | uri_escape }}"
     {% endif %}
     class="portrait"
@@ -36,7 +38,11 @@
       </span>
     {% endif %}
 
-    {% if member.description or type %}
+    {% comment %}
+      lab site: friends of the lab (role: friend, incl. _data/friends.yaml)
+      show only name and affiliation unless a description is given
+    {% endcomment %}
+    {% if member.description or type and member.role != "friend" %}
       <span class="portrait-description">
         {{ member.description | default: type.description }}
       </span>

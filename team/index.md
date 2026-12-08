@@ -23,6 +23,7 @@ Interested in joining us? See [Contact]({{ "/contact/" | relative_url }}).
 ## Friends of the lab
 
 {% include list.html data="members" component="portrait" filter="role == 'friend' && group != 'alum'" %}
+{% include list.html data="friends" component="portrait" %}
 
 {% include section.html %}
 

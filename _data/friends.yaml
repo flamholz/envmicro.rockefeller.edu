@@ -1,0 +1,33 @@
+# Friends of the lab shown on the Team page who link out to their own lab
+# websites instead of having a profile page here (those live in _members/
+# with role: friend). Fields: name, image, affiliation (institution), link.
+
+- name: Yinon Bar-On
+  image: images/people/yinon-bar-on.jpg
+  role: friend
+  affiliation: Weizmann Institute of Science
+  link: https://www.weizmann.ac.il/EPS/bar-on/
+
+- name: Josh Goldford
+  image: images/people/josh-goldford.jpg
+  role: friend
+  affiliation: Dayhoff Labs
+  link: https://www.dayhofflabs.com/
+
+- name: Karna Gowda
+  image: images/people/karna-gowda.jpg
+  role: friend
+  affiliation: Ohio State University
+  link: https://www.gowdalab.org/
+
+- name: Akshit Goyal
+  image: images/people/akshit-goyal.jpg
+  role: friend
+  affiliation: ICTS-TIFR, Bengaluru
+  link: https://www.icts.res.in/people/akshit-goyal
+
+- name: Sarah Kostinski
+  image: images/people/sarah-kostinski.jpg
+  role: friend
+  affiliation: New York University
+  link: https://skostinski.github.io/
