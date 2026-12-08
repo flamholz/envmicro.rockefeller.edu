@@ -8,6 +8,12 @@
   affiliation: Weizmann Institute of Science
   link: https://www.weizmann.ac.il/EPS/bar-on/
 
+- name: Martina Dal Bello
+  image: images/people/martina-dal-bello.jpg
+  role: friend
+  affiliation: Yale University
+  link: https://dalbellolab.com/
+
 - name: Josh Goldford
   image: images/people/josh-goldford.jpg
   role: friend
@@ -31,3 +37,9 @@
   role: friend
   affiliation: New York University
   link: https://skostinski.github.io/
+
+- name: Darcy McRose
+  image: images/people/darcy-mcrose.jpg
+  role: friend
+  affiliation: MIT
+  link: https://mcroselab.com/
