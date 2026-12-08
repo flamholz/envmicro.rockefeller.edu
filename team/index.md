@@ -7,7 +7,15 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-Interested in joining us? See [Contact]({{ "/contact/" | relative_url }}).
+<div class="photo-frame">
+{%
+  include figure.html
+  image="images/photos/nylittle-2026-retreat-group.jpg"
+  link="https://photos.app.goo.gl/ToQLJfMvV656hQDCA"
+  alt="Group photo from the NYLittle retreat 2026 with the McRose and Gowda labs"
+  caption="NYLittle retreat 2026 with the [McRose](https://mcroselab.com/) and [Gowda](https://www.gowdalab.org/) labs, Rockefeller Field Center, Millbrook NY"
+%}
+</div>
 
 {% include section.html %}
 

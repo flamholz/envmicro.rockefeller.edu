@@ -1,10 +1,11 @@
+{% comment %} lab site: optional alt= overrides the caption as alt text (use when the caption has links) {% endcomment %}
 <figure class="figure">
   <a
     {% if include.link %}
       href="{{ include.link | relative_url | uri_escape }}"
     {% endif %}
     class="figure-image"
-    aria-label="{{ include.caption | default: "figure link" | regex_strip }}"
+    aria-label="{{ include.alt | default: include.caption | default: "figure link" | regex_strip }}"
   >
     <img
       src="{{ include.image | relative_url | uri_escape }}"
@@ -12,7 +13,7 @@
         width: {{ include.width | default: "auto" }};
         max-height: {{ include.height | default: "unset" }};
       "
-      alt="{{ include.caption | default: "figure image" | regex_strip }}"
+      alt="{{ include.alt | default: include.caption | default: "figure image" | regex_strip }}"
       loading="lazy"
       {% include fallback.html %}
     >
