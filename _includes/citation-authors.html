@@ -6,12 +6,14 @@
   member when first and last names agree, ignoring middle initials and
   the equal-contribution star; members can list other spellings under
   `aliases:` in their _members/ file. A member with `citation_name:`
-  is always shown under that name (keeping any star).
+  is always shown under that name (keeping any star). Friends of the lab
+  (role: friend, e.g. collaborators) are not lab members and are not bolded.
 {% endcomment %}
 {% assign carve = include.carve | default: 5 %}
 {% assign member_keys = "" | split: "," %}
 {% assign member_shown = "" | split: "," %}
 {% for member in site.members %}
+  {% if member.role == "friend" %}{% continue %}{% endif %}
   {% assign shown_name = member.citation_name | default: "-" %}
   {% assign parts = member.name | split: " " %}
   {% assign key = parts.first | append: " " | append: parts.last %}

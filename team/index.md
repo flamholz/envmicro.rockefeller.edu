@@ -26,16 +26,6 @@ Interested in joining us? See [Contact]({{ "/contact/" | relative_url }}).
 
 {% include section.html %}
 
-## Collaborators
-
-- [Akshit Goyal](https://www.icts.res.in/people/akshit-goyal), TATA Bangalore
-- [Josh Goldford](https://www.dayhofflabs.com/), Dayhoff Labs
-- [Karna Gowda](https://microbiology.osu.edu/people/gowda.51), Ohio State
-- [Sarah Kostinski](https://skostinski.github.io/), NYU
-- [Yinon Bar-On](https://scholar.google.co.il/citations?user=3iE59GcAAAAJ&hl=en), WIS
-
-{% include section.html %}
-
 ## Alumni
 
 {% include list.html data="members" component="portrait" filter="group == 'alum'" %}
