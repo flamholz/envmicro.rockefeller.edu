@@ -30,17 +30,41 @@ We are interested in building a quantitative understanding of collective microbi
 
 Example: [Goyal et al. PNAS 2023](https://www.pnas.org/doi/10.1073/pnas.2309387120).
 
+<div class="photo-frame">
+{%
+  include figure.html
+  image="images/photos/winogradsky-columns-2026-11.jpg"
+  alt="Replicate Winogradsky columns on a windowsill overlooking the East River"
+%}
+</div>
+
 ## Fundamentals of microbial physiology and metabolism
 
 Since we are focused on microbial metabolism in natural settings, we pursue basic questions in microbiology, systems biology, and ecology. In the example below, we developed a mathematical model that links intracellular metabolism to the extracellular environment using concepts from chemistry, finding that this model identified a novel aspect of protein evolution.
 
 Example: [Flamholz et al. PNAS 2025](https://www.pnas.org/doi/10.1073/pnas.2404048121).
 
+<div class="photo-frame photo-frame-small">
+{%
+  include figure.html
+  image="images/photos/spot-plate.jpg"
+  alt="Serial dilutions of four bacterial strains spotted on an agar plate"
+%}
+</div>
+
 ## Environmental analysis
 
 We contribute to analyses of human choices (e.g., meat-eating) and of proposed biotechnologies (e.g., microbial bioproduction).
 
 Examples: [Eshel et al. PNAS 2025](https://www.pnas.org/doi/10.1073/pnas.2404329122), [Lovat et al. Nat. Biotechnol. 2025](https://www.nature.com/articles/s41587-025-02632-w).
+
+<div class="photo-frame">
+{%
+  include figure.html
+  image="images/photos/cow-grazing-meadow.jpg"
+  alt="A cow grazing in a mountain meadow"
+%}
+</div>
 
 {% include section.html %}
 

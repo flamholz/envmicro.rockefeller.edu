@@ -27,3 +27,8 @@
 .photo-frame-wide .figure-image img {
   width: 100% !important;
 }
+
+// photo-frame-small: 70% of the default framed width (e.g. close-ups on /projects/)
+.photo-frame-small .figure-image img {
+  width: min(100%, 448px) !important;
+}
